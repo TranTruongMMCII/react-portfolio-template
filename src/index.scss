@@ -94,7 +94,7 @@ p, a, h1, h2, h3, h4, h5, label, button {
 
 // Menu links scroll here. Keep the heading clear of the fixed 64px navbar on
 // narrow screens, where the section's own 5% top padding is too small to do it.
-#expertise, #history, #education {
+#expertise, #history, #education, #publications {
   scroll-margin-top: max(0px, 64px - 5vw);
 }
 

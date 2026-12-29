@@ -4,4 +4,5 @@ export { default as Main } from "./Main";
 export { default as Expertise } from "./Expertise";
 export { default as Timeline } from "./Timeline";
 export { default as Education } from "./Education";
+export { default as Publications } from "./Publications";
 export { default as FlagIcon } from "./FlagIcon";

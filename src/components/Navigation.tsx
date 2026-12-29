@@ -17,7 +17,7 @@ import MenuIcon from '@mui/icons-material/Menu';
 import Toolbar from '@mui/material/Toolbar';
 
 const drawerWidth = 240;
-const navItems = [['Expertise', 'expertise'], ['Career History', 'history'], ['Education', 'education']];
+const navItems = [['Expertise', 'expertise'], ['Career History', 'history'], ['Education', 'education'], ['Publications', 'publications']];
 
 function Navigation({parentToChild, modeChange}: any) {
 

@@ -4,6 +4,7 @@ import {
   Timeline,
   Expertise,
   Education,
+  Publications,
   Navigation,
   Footer,
 } from "./components";
@@ -52,6 +53,7 @@ function App() {
         <Expertise />
         <Timeline />
         <Education />
+        <Publications />
       </FadeIn>
       <Footer />
     </div>

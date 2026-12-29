@@ -20,6 +20,7 @@ Vite prints the local address when it starts, usually <http://localhost:5173>.
 ## Where to change things
 
 - Page text: `src/components/`, one file per section
+- Papers: the `publications` list at the top of `src/components/Publications.tsx`
 - Contact links: `src/components/SocialLinks.tsx`
 - Styles: `src/index.scss` and `src/assets/styles/`
 - Page title, description, and link preview: `index.html`, with the preview image in `public/og-image.jpg`
