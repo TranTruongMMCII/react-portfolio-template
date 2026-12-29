@@ -9,7 +9,16 @@ interface Publication {
 }
 
 // Add papers here, newest first. The "no publications" line disappears once there is one.
-const publications: Publication[] = [];
+const publications: Publication[] = [
+  {
+    title: "Digital forensic analysis of Dropbox on Windows 10 devices",
+    authors: "Văn Thiên Hoàng, Trần Văn Đan Trường, Đặng Văn Thành Nhân",
+    venue:
+      "Ho Chi Minh City University of Education Journal of Science (in Vietnamese), 20(7), 1180-1189",
+    year: 2023,
+    url: "https://doi.org/10.54607/hcmue.js.20.7.3616(2023)",
+  },
+];
 
 function Publications() {
   return (
