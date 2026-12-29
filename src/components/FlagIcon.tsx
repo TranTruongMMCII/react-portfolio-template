@@ -20,7 +20,6 @@ export default function NameWithFlagImg({
   size = 18,
 }) {
   const src = getFlagSrc(code);
-  console.log("Flag src:", src); // Debug log to check the path
   return (
     <p style={{ display: "flex", alignItems: "center", gap: 8 }}>
       <img

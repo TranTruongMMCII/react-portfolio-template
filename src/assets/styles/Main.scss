@@ -10,11 +10,16 @@
     width: 100%;
     padding: 0px 15%;
     min-height: 700px;
-    background-image: url("../images/bg-dark.png");
+    background-image: url("../images/bg-dark.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
     background-position: center;
+
+    // Upright phones only show the middle of this wide image, so they download just that part.
+    @media (max-width: 768px) and (orientation: portrait) {
+        background-image: url("../images/bg-dark-phone.webp");
+    }
 }
 
 .about-section .content {
@@ -34,6 +39,19 @@
 
     .mobile_social_icons {
         display: none;
+    }
+
+    .headline {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        column-gap: 84px;
+        row-gap: 6px;
+    }
+
+    .aliases {
+        display: flex;
+        gap: 12px;
     }
 
     p {
@@ -65,6 +83,10 @@
 
 @media screen {
     @media (max-width: 567px) {
+        .about-section .content p {
+            font-size: 1.1em;
+        }
+
         .nav-left{
             padding-top: 20px;
             float:left;

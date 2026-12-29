@@ -13,6 +13,8 @@
 
 .vertical-timeline-element h3 {
     color: rgb(39, 40, 34);
+    // Stops narrow phones from splitting "(Back-end)" at its hyphen.
+    text-wrap: balance;
 }
 
 .vertical-timeline-element h4 {

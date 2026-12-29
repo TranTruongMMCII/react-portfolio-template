@@ -16,7 +16,7 @@ code {
 .main-container {
   position: relative;
   background-color: #0d1116;
-
+  font-family: "Lato", sans-serif;
 }
 
 a {
@@ -24,7 +24,7 @@ a {
 }
 
 a:hover {
-  color: #5000ca;
+  color: #b388ff;
   transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out;
 }
 
@@ -92,6 +92,12 @@ p, a, h1, h2, h3, h4, h5, label, button {
   justify-content: center;
 }
 
+// Menu links scroll here. Keep the heading clear of the fixed 64px navbar on
+// narrow screens, where the section's own 5% top padding is too small to do it.
+#expertise, #history, #education {
+  scroll-margin-top: max(0px, 64px - 5vw);
+}
+
 .light-mode {
   background-color: #f8f9fa;
 
@@ -113,7 +119,11 @@ p, a, h1, h2, h3, h4, h5, label, button {
   }
 
   .about-section {
-    background-image: url("./assets/images/bg-light.png");
+    background-image: url("./assets/images/bg-light.webp");
+
+    @media (max-width: 768px) and (orientation: portrait) {
+      background-image: url("./assets/images/bg-light-phone.webp");
+    }
   }
 
   .skills-container svg {

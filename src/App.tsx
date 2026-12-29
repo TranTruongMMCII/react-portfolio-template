@@ -10,15 +10,32 @@ import {
 import FadeIn from "./components/FadeIn";
 import "./index.scss";
 
+type Mode = "dark" | "light";
+
+// Browsers can block storage for privacy, so reading or saving the theme must not break the page.
+function loadMode(): Mode {
+  try {
+    return localStorage.getItem("theme") === "light" ? "light" : "dark";
+  } catch {
+    return "dark";
+  }
+}
+
+function saveMode(mode: Mode) {
+  try {
+    localStorage.setItem("theme", mode);
+  } catch {
+    // Not saved, but the toggle still works for this visit.
+  }
+}
+
 function App() {
-  const [mode, setMode] = useState<string>("dark");
+  const [mode, setMode] = useState<Mode>(loadMode);
 
   const handleModeChange = () => {
-    if (mode === "dark") {
-      setMode("light");
-    } else {
-      setMode("dark");
-    }
+    const nextMode = mode === "dark" ? "light" : "dark";
+    setMode(nextMode);
+    saveMode(nextMode);
   };
 
   useEffect(() => {

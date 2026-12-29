@@ -10,8 +10,8 @@ function Education() {
           <p>The University of Information Technology (UIT) - VNU-HCM</p>
           <p>Dec 2025 - Jan 2028 (Expected)</p>
           <p>
-            Focus on Machine Learning, Computer Vision on Edge Devices
-            (specifically for Person Re-Identification (ReID))
+            Focus: machine learning and computer vision on edge devices,
+            specifically for person re-identification (ReID)
           </p>
         </div>
         <div className="education">
@@ -30,7 +30,7 @@ function Education() {
           <p>
             Thesis: Develop a malware behavioral analysis system.
             <br></br>ICPC, Vietnam Olympiad in Informatics, Cisco Networking,
-            Naprok Procon
+            NAPROCK Procon
           </p>
         </div>
       </div>

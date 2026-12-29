@@ -29,8 +29,8 @@ function Timeline() {
               NAVER VIETNAM
             </h4>
             <p>
-              Fullstack Web Developer (+ ReactJS), Applied AI/LLM Researcher,
-              Project Management Supporter
+              Full-stack web development (with ReactJS), applied AI/LLM
+              research, and project management support
             </p>
           </VerticalTimelineElement>
 
@@ -49,8 +49,8 @@ function Timeline() {
               Hahalolo Travel Social Network
             </h4>
             <p>
-              API Development, Third-party Integration, Database Design,
-              Performance Optimization, Automated Tool
+              API development, third-party integration, database design,
+              performance optimization, and automation tooling
             </p>
           </VerticalTimelineElement>
 
@@ -69,8 +69,8 @@ function Timeline() {
               R2S Joint Stock Company
             </h4>
             <p>
-              Database Design, Software Requirements Specification Preparation,
-              API Development
+              Database design, software requirements specifications, and API
+              development
             </p>
           </VerticalTimelineElement>
 
@@ -89,7 +89,8 @@ function Timeline() {
               R2S Joint Stock Company
             </h4>
             <p>
-              UI/UX Design, API Integration, Mobile Testing, Management Support
+              UI/UX design, API integration, mobile testing, and management
+              support
             </p>
           </VerticalTimelineElement>
         </VerticalTimeline>

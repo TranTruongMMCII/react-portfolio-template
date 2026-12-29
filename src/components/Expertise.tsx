@@ -49,10 +49,10 @@ function Expertise() {
             <FontAwesomeIcon icon={faJava} size="3x" />
             <h3>Back-end Development</h3>
             <p>
-              Experienced in building robust and scalable back-end systems using
-              Java and Spring Boot framework. Skilled in designing RESTful APIs,
-              can work with both SQL and NoSQL databases. Just learnt ReactJS
-              recently for full-stack development.
+              I build scalable back-end systems with Java and Spring Boot,
+              design RESTful APIs, and work with both SQL and NoSQL databases. I
+              also do full-stack work with ReactJS, which I picked up more
+              recently.
             </p>
             <div className="flex-chips">
               <span className="chip-title">Tech stack:</span>
@@ -66,10 +66,10 @@ function Expertise() {
             <FontAwesomeIcon icon={faDocker} size="3x" />
             <h3>DevOps & Automation</h3>
             <p>
-              Config and manage CI/CD pipelines for different environments to
-              streamline deployment and ensure consistent, reliable software
-              delivery. Self-taught AWS, cloud architecture, containerization,
-              and Kubernetes fundamentals.
+              I configure and manage CI/CD pipelines for different environments
+              to keep deployment simple and releases consistent and reliable.
+              I'm self-taught in AWS, cloud architecture, containerization, and
+              Kubernetes fundamentals.
             </p>
             <div className="flex-chips">
               <span className="chip-title">Tech stack:</span>
@@ -83,10 +83,11 @@ function Expertise() {
             <FontAwesomeIcon icon={faPython} size="3x" />
             <h3>Enthusiastic Researcher</h3>
             <p>
-              Passionate about exploring the latest advancements in AI and LLMs.
-              Hands-on experience in data analysis, model training, and
-              evaluation using Python and PyTorch. Focus on ML, CV on Edge
-              Devices (specifically for Agriculture applications).
+              I enjoy exploring the latest advances in AI and LLMs, and I have
+              hands-on experience with data analysis, model training, and
+              evaluation in Python and PyTorch. My research focuses on machine
+              learning and computer vision on edge devices, specifically for
+              person re-identification (ReID).
             </p>
             <div className="flex-chips">
               <span className="chip-title">Tech stack:</span>
